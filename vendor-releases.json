@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-23",
+ "fetched": "2026-11-30",
  "vendors": {
   "anthropic": {
    "url": "https://www.anthropic.com/news",
@@ -25,19 +25,19 @@
    "url": "https://openai.com/news/",
    "items": [
     {
-     "title": "Perplexity and Intelligence",
-     "url": "https://openai.com/index/perplexity-and-intelligence",
-     "date": "Sun, 22 Nov 2026"
+     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+     "date": "Tue, 24 Nov 2026"
     },
     {
-     "title": "Combatting adversarial distillation",
-     "url": "https://openai.com/index/combatting-adversarial-distillation",
-     "date": "Fri, 20 Nov 2026"
+     "title": "Searching for distant planets with Astra",
+     "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+     "date": "Tue, 24 Nov 2026"
     },
     {
-     "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-     "url": "https://openai.com/business/customer-stories/hebbia",
-     "date": "Fri, 20 Nov 2026"
+     "title": "How Intentful uses dots to make more time for growth",
+     "url": "https://openai.com/business/customer-stories/intentful-dots",
+     "date": "Tue, 24 Nov 2026"
     }
    ]
   },
@@ -45,19 +45,19 @@
    "url": "https://blog.google/technology/ai/",
    "items": [
     {
+     "title": "We're rolling out a new model training control for Search Services History.",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "date": "Mon, 30 Nov 2026"
+    },
+    {
+     "title": "How Gemini is changing the game for Golden State's organization and fans.",
+     "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+     "date": "Tue, 24 Nov 2026"
+    },
+    {
      "title": "A more tailored Google Search that’s uniquely yours",
      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
      "date": "Mon, 23 Nov 2026"
-    },
-    {
-     "title": "Introducing Tool Retrieval in the Gemini API",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-     "date": "Thu, 19 Nov 2026"
-    },
-    {
-     "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-     "date": "Thu, 19 Nov 2026"
     }
    ]
   },
