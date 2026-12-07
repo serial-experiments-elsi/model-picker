@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-07",
  "vendors": {
   "anthropic": {
    "url": "https://www.anthropic.com/news",
@@ -10,13 +10,13 @@
      "date": ""
     },
     {
-     "title": "Public benefit fund",
-     "url": "https://www.anthropic.com/news/public-benefit-fund",
+     "title": "Joint statement cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
      "date": ""
     },
     {
-     "title": "S1 sec",
-     "url": "https://www.anthropic.com/news/s1-sec",
+     "title": "Features",
+     "url": "https://www.anthropic.com/news/features",
      "date": ""
     }
    ]
@@ -25,19 +25,19 @@
    "url": "https://openai.com/news/",
    "items": [
     {
-     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-     "date": "Tue, 24 Nov 2026"
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "date": "Sat, 05 Dec 2026"
     },
     {
-     "title": "Searching for distant planets with Astra",
-     "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-     "date": "Tue, 24 Nov 2026"
+     "title": "Expanding AI access for California’s public servants",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "date": "Fri, 04 Dec 2026"
     },
     {
-     "title": "How Intentful uses dots to make more time for growth",
-     "url": "https://openai.com/business/customer-stories/intentful-dots",
-     "date": "Tue, 24 Nov 2026"
+     "title": "Sierra completes 3 months of work in 2 days with Codex",
+     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+     "date": "Fri, 04 Dec 2026"
     }
    ]
   },
@@ -45,19 +45,19 @@
    "url": "https://blog.google/technology/ai/",
    "items": [
     {
-     "title": "We're rolling out a new model training control for Search Services History.",
-     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-     "date": "Mon, 30 Nov 2026"
+     "title": "Introducing mid-conversation instructions in the Gemini API",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "date": "Thu, 03 Dec 2026"
     },
     {
-     "title": "How Gemini is changing the game for Golden State's organization and fans.",
-     "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-     "date": "Tue, 24 Nov 2026"
+     "title": "The latest AI news we announced in November 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+     "date": "Thu, 03 Dec 2026"
     },
     {
-     "title": "A more tailored Google Search that’s uniquely yours",
-     "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-     "date": "Mon, 23 Nov 2026"
+     "title": "3 Gemini holiday trends — and prompts to try",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+     "date": "Thu, 03 Dec 2026"
     }
    ]
   },
