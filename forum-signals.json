@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-15",
  "models": {
   "anthropic/claude-opus-5.5": {
-   "mentions": 11,
+   "mentions": 10,
    "threads": [
     {
      "title": "Claude Opus 5.5",
@@ -25,7 +25,7 @@
    ]
   },
   "anthropic/claude-sonnet-5.5": {
-   "mentions": 4,
+   "mentions": 3,
    "threads": [
     {
      "title": "Claude Sonnet 5.5 for code review: More catches than Sonnet 5, in half the time",
@@ -40,10 +40,10 @@
      "score": 4
     },
     {
-     "title": "2026 Frontier Token Economics: GPT-6.1 Terra Pro vs Claude Sonnet 5.5 vs DeepSeek V4.1 (And Why Deploys Bust Your Prefix Cache)",
-     "url": "https://dev.to/tokenmargindev/2026-frontier-token-economics-gpt-61-terra-pro-vs-claude-sonnet-55-vs-deepseek-v41-and-why-1g81",
-     "src": "Dev.to",
-     "score": 3
+     "title": "Elevated errors for Claude Sonnet 5.5",
+     "url": "https://news.ycombinator.com/item?id=50228908",
+     "src": "HN",
+     "score": 1
     }
    ]
   },
@@ -71,7 +71,7 @@
    ]
   },
   "openai/gpt-6.1-sol": {
-   "mentions": 13,
+   "mentions": 11,
    "threads": [
     {
      "title": "GPT 6.1 Sol: Near-Astra intelligence for a fifth of the price",
